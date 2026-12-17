@@ -1,4 +1,4 @@
-⁷Hi, I'm Spoorthi! 👋
+Hi, I'm Spoorthi! 👋
 
 ### 🎓 B.Tech Student | Artificial Intelligence & Machine Learning
 
