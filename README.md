@@ -25,7 +25,7 @@ I'm an aspiring software developer passionate about technology, programming, and
 - Become a skilled Software Engineer
 
 ### 📫 Connect With Me
-- GitHub: [sporthireddy22](https://github.com/spoorthireddy22)
+- GitHub: [spoorthireddy22](https://github.com/spoorthireddy22)
 
 ---
 ⭐ Thanks for visiting my profile!
