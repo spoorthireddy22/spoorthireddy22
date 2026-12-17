@@ -1,4 +1,4 @@
-Hi, I'm Spoorthi! 👋
+⁷Hi, I'm Spoorthi! 👋
 
 ### 🎓 B.Tech Student | Artificial Intelligence & Machine Learning
 
@@ -25,7 +25,7 @@ I'm an aspiring software developer passionate about technology, programming, and
 - Become a skilled Software Engineer
 
 ### 📫 Connect With Me
-- GitHub: [spporthireddy22](https://github.com/spoorthireddy22)
+- GitHub: [sporthireddy22](https://github.com/spoorthireddy22)
 
 ---
 ⭐ Thanks for visiting my profile!
